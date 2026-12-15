@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+local.properties
+/build/
+*/build/
+
+# IDE
+.idea/
+*.iml
+
+# Build outputs and keys — never commit these
+*.apk
+*.keystore
